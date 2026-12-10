@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1792011763875184640",
+    "conversation_id": "2115015968531595511",
+    "created_at": "2026-10-27T10:44:38.000Z",
+    "display_text_range": [
+      13,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T11:44:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115031912716861541"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2101642234982703105",
+          "start": 0,
+          "username": "sphereyoung"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115031912716861541",
+    "in_reply_to_user_id": "2101642234982703105",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115029472965779834",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sphereyoung 抱抱你啊，希望我们都能遇到正常人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1792011763875184640",
+        "conversation_id": "2115015968531595511",
+        "created_at": "2026-10-27T10:44:38.000Z",
+        "display_text_range": [
+          13,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T11:44:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115031912716861541"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2101642234982703105",
+              "start": 0,
+              "username": "sphereyoung"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115031912716861541",
+        "in_reply_to_user_id": "2101642234982703105",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115029472965779834",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sphereyoung 抱抱你啊，希望我们都能遇到正常人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2101642234982703105",
+        "conversation_id": "2115015968531595511",
+        "created_at": "2026-10-27T10:34:56.000Z",
+        "display_text_range": [
+          17,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T11:34:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115029472965779834"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1792011763875184640",
+              "start": 0,
+              "username": "lnmng5262080968"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115029472965779834",
+        "in_reply_to_user_id": "1792011763875184640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115028466597007535",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lnmng5262080968 还有消息我必须秒回，然后平时聊天猜不到她真正意图也会把我删了，要我去加回来。我后面把她删了，她申请加我申请了五六次。这个完全就是很多女孩和对象的日常"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-19T01:58:03.000Z",
+        "description": "愚痴垢 黑泥｜这里不是真实的我",
+        "id": "1792011763875184640",
+        "is_identity_verified": false,
+        "location": "來世",
+        "most_recent_tweet_id": "2115031912716861541",
+        "name": "凛凛",
+        "pinned_tweet_id": "2112435340166516813",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1792011763875184640/1737976928",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1827703494901641217/zufunPkj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1885,
+          "following_count": 301,
+          "like_count": 18613,
+          "listed_count": 5,
+          "media_count": 229,
+          "tweet_count": 6499
+        },
+        "url": "",
+        "username": "lnmng5262080968",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-20T12:00:09.000Z",
+        "description": "小小天地",
+        "id": "2101642234982703105",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115029472965779834",
+        "name": "ze_Breeze",
+        "pinned_tweet_id": "2103526706040771021",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2101642234982703105/1792334387",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113845501917614080/yUtLxAuL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 48,
+          "like_count": 2061,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 547
+        },
+        "url": "",
+        "username": "sphereyoung",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

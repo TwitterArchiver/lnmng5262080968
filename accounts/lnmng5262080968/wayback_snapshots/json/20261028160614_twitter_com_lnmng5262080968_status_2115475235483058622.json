@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1792011763875184640",
+    "conversation_id": "2115475235483058622",
+    "created_at": "2026-10-28T16:06:14.000Z",
+    "display_text_range": [
+      0,
+      99
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T17:06:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115475235483058622"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2115475235483058622",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我没有存款，下个月房租该怎么办呢，还要吃饭。活着好难哦，可能会去干点日结过渡一下。不过我最近好累，再也没有工作学习的心气，也许做简单不动脑子的体力活还真不错。\n首先保证不睡大街不饿死，其他都无所谓了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1792011763875184640",
+        "conversation_id": "2115475235483058622",
+        "created_at": "2026-10-28T16:06:14.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T17:06:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115475235483058622"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115475235483058622",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我没有存款，下个月房租该怎么办呢，还要吃饭。活着好难哦，可能会去干点日结过渡一下。不过我最近好累，再也没有工作学习的心气，也许做简单不动脑子的体力活还真不错。\n首先保证不睡大街不饿死，其他都无所谓了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-19T01:58:03.000Z",
+        "description": "愚痴垢 黑泥｜这里不是真实的我",
+        "id": "1792011763875184640",
+        "is_identity_verified": false,
+        "location": "來世",
+        "most_recent_tweet_id": "2115475235483058622",
+        "name": "凛凛",
+        "pinned_tweet_id": "2112435340166516813",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1792011763875184640/1737976928",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1827703494901641217/zufunPkj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1889,
+          "following_count": 302,
+          "like_count": 18646,
+          "listed_count": 5,
+          "media_count": 228,
+          "tweet_count": 6515
+        },
+        "url": "",
+        "username": "lnmng5262080968",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

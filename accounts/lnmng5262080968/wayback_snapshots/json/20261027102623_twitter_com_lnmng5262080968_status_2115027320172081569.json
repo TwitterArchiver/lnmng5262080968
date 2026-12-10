@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1792011763875184640",
+    "conversation_id": "2114944404788318328",
+    "created_at": "2026-10-27T10:26:23.000Z",
+    "display_text_range": [
+      10,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T11:26:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115027320172081569"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1348560725845962753",
+          "start": 0,
+          "username": "WholeYak"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115027320172081569",
+    "in_reply_to_user_id": "1348560725845962753",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115004909586460997",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@WholeYak 哦不过我已经远离社交了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1792011763875184640",
+        "conversation_id": "2114944404788318328",
+        "created_at": "2026-10-27T10:26:23.000Z",
+        "display_text_range": [
+          10,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T11:26:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115027320172081569"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1348560725845962753",
+              "start": 0,
+              "username": "WholeYak"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115027320172081569",
+        "in_reply_to_user_id": "1348560725845962753",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115004909586460997",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WholeYak 哦不过我已经远离社交了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1348560725845962753",
+        "conversation_id": "2114944404788318328",
+        "created_at": "2026-10-27T08:57:19.000Z",
+        "display_text_range": [
+          17,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T09:57:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115004909586460997"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1792011763875184640",
+              "start": 0,
+              "username": "lnmng5262080968"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115004909586460997",
+        "in_reply_to_user_id": "1792011763875184640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 191,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114944404788318328",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lnmng5262080968 感觉聊天框这个女的也不是什么善茬啊。圈子问题吧。其实我发现认同勾心斗角的人在真诚的圈子里根本混不下去，因为她会为自己不够真诚而觉得无聊和低自尊，于是又回去那个勾心斗角的圈子了，边骂边离不开。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-19T01:58:03.000Z",
+        "description": "愚痴垢 黑泥｜这里不是真实的我",
+        "id": "1792011763875184640",
+        "is_identity_verified": false,
+        "location": "來世",
+        "most_recent_tweet_id": "2115027320172081569",
+        "name": "凛凛",
+        "pinned_tweet_id": "2112435340166516813",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1792011763875184640/1737976928",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1827703494901641217/zufunPkj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1885,
+          "following_count": 301,
+          "like_count": 18604,
+          "listed_count": 5,
+          "media_count": 229,
+          "tweet_count": 6492
+        },
+        "url": "",
+        "username": "lnmng5262080968",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-11T09:22:07.000Z",
+        "description": "过好每一天˗ˋˏ ♡ ˎˊ˗",
+        "id": "1348560725845962753",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2115024494444298357",
+        "name": "hhhappiness ੭ ᐕ)੭*⁾⁾",
+        "pinned_tweet_id": "2011121697194152201",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1348560725845962753/1751952238",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070814392913108992/jEEyC66m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 53,
+          "like_count": 8476,
+          "listed_count": 0,
+          "media_count": 5254,
+          "tweet_count": 25415
+        },
+        "url": "",
+        "username": "WholeYak",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

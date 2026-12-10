@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1792011763875184640",
+    "conversation_id": "2114944404788318328",
+    "created_at": "2026-10-27T13:08:23.000Z",
+    "display_text_range": [
+      17,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T14:08:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115068089520013597"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2067400844828712960",
+          "start": 0,
+          "username": "Brainberry_love"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115068089520013597",
+    "in_reply_to_user_id": "2067400844828712960",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115045170073006296",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Brainberry_love 对，我感觉现在的好人都独来独往淡淡的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1792011763875184640",
+        "conversation_id": "2114944404788318328",
+        "created_at": "2026-10-27T13:08:23.000Z",
+        "display_text_range": [
+          17,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T14:08:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115068089520013597"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2067400844828712960",
+              "start": 0,
+              "username": "Brainberry_love"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115068089520013597",
+        "in_reply_to_user_id": "2067400844828712960",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115045170073006296",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Brainberry_love 对，我感觉现在的好人都独来独往淡淡的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2067400844828712960",
+        "conversation_id": "2114944404788318328",
+        "created_at": "2026-10-27T11:37:18.000Z",
+        "display_text_range": [
+          17,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T12:37:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115045170073006296"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1792011763875184640",
+              "start": 0,
+              "username": "lnmng5262080968"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115045170073006296",
+        "in_reply_to_user_id": "1792011763875184640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 43,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114944404788318328",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lnmng5262080968 很多时候是对的，我大一有一次释放善意就被当成傻子+丫鬟对待，气得我心悸犯了👎"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-19T01:58:03.000Z",
+        "description": "愚痴垢 黑泥｜这里不是真实的我",
+        "id": "1792011763875184640",
+        "is_identity_verified": false,
+        "location": "來世",
+        "most_recent_tweet_id": "2115068089520013597",
+        "name": "凛凛",
+        "pinned_tweet_id": "2112435340166516813",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1792011763875184640/1737976928",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1827703494901641217/zufunPkj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1885,
+          "following_count": 302,
+          "like_count": 18621,
+          "listed_count": 5,
+          "media_count": 229,
+          "tweet_count": 6503
+        },
+        "url": "",
+        "username": "lnmng5262080968",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-18T00:17:19.000Z",
+        "description": "04/intp/bi/精品神药服用中\n完全个人账户，90%当发泄日记用\n日常重力系言论大放送，夹杂norman相关言论，偶尔穿插画的画之类的\n想有人陪我玩🥲",
+        "id": "2067400844828712960",
+        "is_identity_verified": false,
+        "location": "您的爱与期盼之中",
+        "most_recent_tweet_id": "2115045170073006296",
+        "name": "脑髓雪泥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2067400844828712960/1781744038",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067401969589977088/9TWQ6SnQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 101,
+          "like_count": 3672,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 268
+        },
+        "url": "",
+        "username": "Brainberry_love",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

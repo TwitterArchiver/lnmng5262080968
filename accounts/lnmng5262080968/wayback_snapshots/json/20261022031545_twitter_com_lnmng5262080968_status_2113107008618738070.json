@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1792011763875184640",
+    "conversation_id": "2112741951745544481",
+    "created_at": "2026-10-22T03:15:45.000Z",
+    "display_text_range": [
+      14,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T04:15:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113107008618738070"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1794743496970260482",
+          "start": 0,
+          "username": "zonezzzzzzzz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113107008618738070",
+    "in_reply_to_user_id": "1794743496970260482",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112973135687626866",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zonezzzzzzzz 我是低薪上班族捏 那你这么说可以蹲二手了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1792011763875184640",
+        "conversation_id": "2112741951745544481",
+        "created_at": "2026-10-22T03:15:45.000Z",
+        "display_text_range": [
+          14,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T04:15:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113107008618738070"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1794743496970260482",
+              "start": 0,
+              "username": "zonezzzzzzzz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113107008618738070",
+        "in_reply_to_user_id": "1794743496970260482",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112973135687626866",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zonezzzzzzzz 我是低薪上班族捏 那你这么说可以蹲二手了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1794743496970260482",
+        "conversation_id": "2112741951745544481",
+        "created_at": "2026-10-21T18:23:47.000Z",
+        "display_text_range": [
+          17,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T19:23:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112973135687626866"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1792011763875184640",
+              "start": 0,
+              "username": "lnmng5262080968"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112973135687626866",
+        "in_reply_to_user_id": "1792011763875184640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 204,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112741951745544481",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lnmng5262080968 学生党攒攒钱也可以买 不过新鲜感也就两三个月 现在一个星期都不一定打开一次 我还是很闲的大学生 上班族应该使用率更低吧 不过买了不后悔😇还是很好玩的 尤其是塞尔达"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-19T01:58:03.000Z",
+        "description": "愚痴垢 黑泥｜这里不是真实的我",
+        "id": "1792011763875184640",
+        "is_identity_verified": false,
+        "location": "來世",
+        "most_recent_tweet_id": "2113107008618738070",
+        "name": "凛凛",
+        "pinned_tweet_id": "2112435340166516813",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1792011763875184640/1737976928",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1827703494901641217/zufunPkj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1882,
+          "following_count": 300,
+          "like_count": 18590,
+          "listed_count": 5,
+          "media_count": 226,
+          "tweet_count": 6473
+        },
+        "url": "",
+        "username": "lnmng5262080968",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-26T14:53:01.000Z",
+        "description": "喵",
+        "id": "1794743496970260482",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2112987132327551238",
+        "name": "zz",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1794743496970260482/1790099695",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102072850270347264/IrUMOLBq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 14,
+          "like_count": 63,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 54
+        },
+        "url": "",
+        "username": "zonezzzzzzzz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

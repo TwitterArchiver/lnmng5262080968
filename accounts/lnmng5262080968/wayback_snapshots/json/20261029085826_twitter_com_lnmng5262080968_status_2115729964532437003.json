@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1792011763875184640",
+    "conversation_id": "2115638013640536385",
+    "created_at": "2026-10-29T08:58:26.000Z",
+    "display_text_range": [
+      10,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T09:58:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115729964532437003"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1974853278988197888",
+          "start": 0,
+          "username": "wzfk9999"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115729964532437003",
+    "in_reply_to_user_id": "1974853278988197888",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115638013640536385",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wzfk9999 感觉没希望了，维权成本比我工资都高"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1792011763875184640",
+        "conversation_id": "2115638013640536385",
+        "created_at": "2026-10-29T08:58:26.000Z",
+        "display_text_range": [
+          10,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T09:58:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115729964532437003"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1974853278988197888",
+              "start": 0,
+              "username": "wzfk9999"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115729964532437003",
+        "in_reply_to_user_id": "1974853278988197888",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115638013640536385",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wzfk9999 感觉没希望了，维权成本比我工资都高"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1974853278988197888",
+        "conversation_id": "2115638013640536385",
+        "created_at": "2026-10-29T02:53:03.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T03:53:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115638013640536385"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lnmng526208096…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/lnmng5262080968/status/2115474083588784203",
+              "start": 35,
+              "url": "https://t.co/Dti2e13SL9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115638013640536385",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115474083588784203",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "冷知识：试用期结束就辞退是不合法的，可以申请2n，也就是赔偿2个月。 https://t.co/Dti2e13SL9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-19T01:58:03.000Z",
+        "description": "愚痴垢 黑泥｜这里不是真实的我",
+        "id": "1792011763875184640",
+        "is_identity_verified": false,
+        "location": "來世",
+        "most_recent_tweet_id": "2115729964532437003",
+        "name": "凛凛",
+        "pinned_tweet_id": "2112435340166516813",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1792011763875184640/1737976928",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1827703494901641217/zufunPkj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1908,
+          "following_count": 301,
+          "like_count": 18668,
+          "listed_count": 5,
+          "media_count": 228,
+          "tweet_count": 6522
+        },
+        "url": "",
+        "username": "lnmng5262080968",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-05T15:05:13.000Z",
+        "description": "AI 时代下的末代码农\n❤️求互关❤️求串门❤️",
+        "id": "1974853278988197888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115727266617667987",
+        "name": "超级无敌王俊凯大王",
+        "pinned_tweet_id": "2109475509231042737",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1974853278988197888/1791772433",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109472591681613824/YeOixQWj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 925,
+          "following_count": 1021,
+          "like_count": 1563,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 455
+        },
+        "url": "",
+        "username": "wzfk9999",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1792011763875184640",
+    "conversation_id": "2114545742581006559",
+    "created_at": "2026-10-30T15:51:08.000Z",
+    "display_text_range": [
+      10,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T16:51:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116196210021417033"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1566001172636348418",
+          "start": 0,
+          "username": "yinkai66"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116196210021417033",
+    "in_reply_to_user_id": "1566001172636348418",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115820550605967600",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yinkai66 ohno还想去那打工来着"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1792011763875184640",
+        "conversation_id": "2114545742581006559",
+        "created_at": "2026-10-30T15:51:08.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T16:51:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116196210021417033"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1566001172636348418",
+              "start": 0,
+              "username": "yinkai66"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116196210021417033",
+        "in_reply_to_user_id": "1566001172636348418",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115820550605967600",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yinkai66 ohno还想去那打工来着"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1566001172636348418",
+        "conversation_id": "2114545742581006559",
+        "created_at": "2026-10-29T14:58:23.000Z",
+        "display_text_range": [
+          17,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T15:58:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115820550605967600"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1792011763875184640",
+              "start": 0,
+              "username": "lnmng5262080968"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115820550605967600",
+        "in_reply_to_user_id": "1792011763875184640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115729792998015256",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lnmng5262080968 大部分这种连锁餐饮都压榨，只不过滨寿司非常累（客流量大），需要干的活也就多。比如前厅的有时候会被叫去后厨洗碗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-19T01:58:03.000Z",
+        "description": "愚痴垢 黑泥｜这里不是真实的我",
+        "id": "1792011763875184640",
+        "is_identity_verified": false,
+        "location": "來世",
+        "most_recent_tweet_id": "2116196210021417033",
+        "name": "凛凛",
+        "pinned_tweet_id": "2112435340166516813",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1792011763875184640/1737976928",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1827703494901641217/zufunPkj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1915,
+          "following_count": 301,
+          "like_count": 18695,
+          "listed_count": 5,
+          "media_count": 228,
+          "tweet_count": 6531
+        },
+        "url": "",
+        "username": "lnmng5262080968",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-03T09:52:38.000Z",
+        "description": "你也休息休息吧。要喝的吗？枕头呢？小说呢？别和我客气…真不用？你还挺潇洒的嘛…",
+        "id": "1566001172636348418",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116153332343448007",
+        "name": "茜特菈莉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1566001172636348418/1730336094",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1904702876481646592/820W2w8E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 79,
+          "following_count": 605,
+          "like_count": 29051,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 757
+        },
+        "url": "",
+        "username": "yinkai66",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

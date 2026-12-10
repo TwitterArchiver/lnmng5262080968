@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112422414173052928"
+      ]
+    },
+    "author_id": "1792011763875184640",
+    "conversation_id": "2112422432548257898",
+    "created_at": "2026-10-20T05:55:29.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T06:55:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112422432548257898"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/lWr9A1Pagt",
+          "end": 27,
+          "expanded_url": "https://x.com/lnmng5262080968/status/2112422432548257898/photo/1",
+          "media_key": "3_2112422414173052928",
+          "start": 4,
+          "url": "https://t.co/lWr9A1Pagt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112422432548257898",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112422414173052928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "铸币吧 https://t.co/lWr9A1Pagt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112422414173052928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDU_lxboAABDrh.jpg",
+        "width": 1577
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112422414173052928"
+          ]
+        },
+        "author_id": "1792011763875184640",
+        "conversation_id": "2112422432548257898",
+        "created_at": "2026-10-20T05:55:29.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T06:55:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112422432548257898"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lWr9A1Pagt",
+              "end": 27,
+              "expanded_url": "https://x.com/lnmng5262080968/status/2112422432548257898/photo/1",
+              "media_key": "3_2112422414173052928",
+              "start": 4,
+              "url": "https://t.co/lWr9A1Pagt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112422432548257898",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112422414173052928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "铸币吧 https://t.co/lWr9A1Pagt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-19T01:58:03.000Z",
+        "description": "愚痴垢 黑泥｜这里不是真实的我",
+        "id": "1792011763875184640",
+        "is_identity_verified": false,
+        "location": "來世",
+        "most_recent_tweet_id": "2112422432548257898",
+        "name": "凛凛",
+        "pinned_tweet_id": "2039434499168374989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1792011763875184640/1737976928",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1827703494901641217/zufunPkj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1877,
+          "following_count": 300,
+          "like_count": 18540,
+          "listed_count": 5,
+          "media_count": 225,
+          "tweet_count": 6456
+        },
+        "url": "",
+        "username": "lnmng5262080968",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

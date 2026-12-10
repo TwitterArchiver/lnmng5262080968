@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1792011763875184640",
+    "conversation_id": "2112741951745544481",
+    "created_at": "2026-10-22T03:13:39.000Z",
+    "display_text_range": [
+      12,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T04:13:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113106483613458849"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2094340714343608320",
+          "start": 0,
+          "username": "AsdBffdizx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113106483613458849",
+    "in_reply_to_user_id": "2094340714343608320",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113002272842281362",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AsdBffdizx 对对真的很想玩任天堂独家😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1792011763875184640",
+        "conversation_id": "2112741951745544481",
+        "created_at": "2026-10-22T03:13:39.000Z",
+        "display_text_range": [
+          12,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T04:13:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113106483613458849"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2094340714343608320",
+              "start": 0,
+              "username": "AsdBffdizx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113106483613458849",
+        "in_reply_to_user_id": "2094340714343608320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113002272842281362",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AsdBffdizx 对对真的很想玩任天堂独家😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2094340714343608320",
+        "conversation_id": "2112741951745544481",
+        "created_at": "2026-10-21T20:19:34.000Z",
+        "display_text_range": [
+          17,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T21:19:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113002272842281362"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1792011763875184640",
+              "start": 0,
+              "username": "lnmng5262080968"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113002272842281362",
+        "in_reply_to_user_id": "1792011763875184640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 69,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112741951745544481",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lnmng5262080968 如果喜欢rtt独家或者想玩乙就攒一笔买呗。打喷的时候是用switch最多的，然后就是出了新游戏会上去玩玩，塞尔达人森之类的。或者搞寨机一步到位，但是要折腾"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-19T01:58:03.000Z",
+        "description": "愚痴垢 黑泥｜这里不是真实的我",
+        "id": "1792011763875184640",
+        "is_identity_verified": false,
+        "location": "來世",
+        "most_recent_tweet_id": "2113106483613458849",
+        "name": "凛凛",
+        "pinned_tweet_id": "2112435340166516813",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1792011763875184640/1737976928",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1827703494901641217/zufunPkj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1882,
+          "following_count": 300,
+          "like_count": 18585,
+          "listed_count": 5,
+          "media_count": 226,
+          "tweet_count": 6470
+        },
+        "url": "",
+        "username": "lnmng5262080968",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-31T08:26:08.000Z",
+        "description": "躺平期间在做什么",
+        "id": "2094340714343608320",
+        "is_identity_verified": false,
+        "location": "床上",
+        "most_recent_tweet_id": "2113002763055772094",
+        "name": "Asd Bff",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094340714343608320/1789686534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110644113171456000/cq5vfC7e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 43,
+          "like_count": 65,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 351
+        },
+        "url": "",
+        "username": "AsdBffdizx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
